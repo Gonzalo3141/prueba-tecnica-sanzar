@@ -13,6 +13,7 @@ También es importante a la hora de ejecutarlo, como hace uso de rutas dentro de
 Si se prefiere se me puede solicitar por correo el archivo .rar que al extraer conserva la estructura local deseada.
 
 En caso de ejecutarlo, fijarse sobre todo en los textos de los Markdown y en los resultados de las celdas al ejecutarlas. El código en si parece muy largo por la metodología de trabajo que hice. Se podría haber optimizado algo más definiendo muchas funciones al principio pues se repiten su uso en varias celdas, sin embargo hubiera seguido siendo largo por el resultado cuidado que quería obtener de cada celda.
+El trabajo está más desarrollado en el archivo de VS-Code que en la memoria e cuento a algunas visualizaciones extra.
 
 El código genera información tal como archivos .csv, .gifs, .png y .mp4 en la carpeta de resultados. Dejo adjuntos en esa carpeta algunos resultados obtenidos de una ejecución del código que se hacen referencia en la memoria, en caso de ejecutar de nuevo el código cambiando algún parámetro se deberían sustituir por los de la nueva ejecución.
 
