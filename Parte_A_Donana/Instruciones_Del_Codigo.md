@@ -107,7 +107,7 @@ Una vez preparado el entorno y organizada la estructura de carpetas:
 1. Abrir en VS Code la carpeta `Parte_A_Donana` como carpeta del proyecto.
 2. Abrir el archivo `Parte_A_Donana_local_reproducible_documentado.ipynb`.
 3. Seleccionar el kernel de Python correspondiente al entorno de Anaconda preparado.
-4. Ejecutar las celdas siguiendo el orden del Notebook, desde el principio hasta el final (hay alguna celda de ilustración de resultados que se pueden omitir su ejecución, pero como mucho tarda 5 minutos una que representa todos los mosaicos clasificados en alguna lista numerosa).
+4. Ejecutar las celdas siguiendo el orden del Notebook, desde el principio hasta el final (hay alguna celda de ilustración de resultados que se pueden omitir su ejecución, pero como mucho tarda 5 minutos una que representa todos los mosaicos clasificados una lista a elección resultado del cribado).
 
 El funcionamiento de cada fase se va explicando a lo largo del propio archivo, mediante apartados de texto que describen el objetivo de las operaciones y los resultados que se van obteniendo.
 
