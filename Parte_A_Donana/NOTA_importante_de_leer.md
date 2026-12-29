@@ -2,7 +2,7 @@
 
 Análisis de la evolución de la superficie inundada mediante imágenes Sentinel-2.
 
-Sobre el código:
+## Sobre el código:
 
 El código está hecho en VS-Code con un entorno de python creado en anaconda. Desde el cmd.exe de anaconda se descargaron distintas librerías y paquetes para preparar el entorno.
 Estas quedan indicadas junto con la explicación del uso de este código en el archivo de esta carpeta llamado Instruciones_Del_Codigo.
