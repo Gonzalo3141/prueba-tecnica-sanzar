@@ -121,4 +121,4 @@ Entre los principales resultados se encuentran:
 - `ultimo_fotograma_desplazamiento.png`: imagen correspondiente al último instante representado en la animación.
 
 Los nombres anteriores corresponden a los resultados previstos por el Notebook. La carpeta de resultados se genera durante la ejecución, por lo que no es necesario crear previamente los archivos de salida.
-Sin embargo creo la carpeta y subo dos archivos de los cuales uno de ellos se le hace referencia en la memoria de esta parte.
+La generación del gif tarda unos 10 minutos debido a la gran cantidad de registros temporales, pretendía adjuntarlo en este repositorio pero por ese mismo motivo ocupa demasiado.
